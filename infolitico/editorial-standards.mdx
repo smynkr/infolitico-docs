@@ -33,9 +33,16 @@ quotation, or generated claim is error-free.
 ### 3. Source and commentary quotations
 
 The pipeline supplies source and commentary quotations as input and checks the
-quotes selected for an outline against those supplied records. Quotation
-guards cover recognized forms; they are not a general fact-check of every
-sentence and do not prove that no fabricated quotation can pass.
+quotes selected for an outline against those supplied records. When the
+pipeline drafts from the fetched source article, a story quotation is also
+accepted when the article itself presents those exact words inside its own
+quotation marks: the words must form one contiguous run inside a single
+article quotation, with no changed, added, or dropped words. Quotations
+attributed to Scripture keep their stricter verse checks regardless, and the
+Bible citation checks never consult the article. The fetched article text is
+held in memory for this comparison only — it is never persisted or logged.
+Quotation guards cover recognized forms; they are not a general fact-check of
+every sentence and do not prove that no fabricated quotation can pass.
 
 ### 4. Protected-person checks
 
