@@ -1,33 +1,26 @@
 ---
 title: "Morning newsletter"
-description: "Newsletter consent, sender implementation, and the boundary between checked-in schedule and verified delivery."
+description: "Newsletter consent, cadence, digest contents, delivery, and how signup records are retained."
 ---
 
-The signup flow is double opt-in for an intended digest. The source repository
-contains a sender and daily timer configuration. A dated operations record
-documents one production timer run on 2026-08-16 that skipped an edition; it
-does not establish current scheduler/provider state or a delivered digest.
+The signup flow is double opt-in for an intended digest. The digest has been
+sending since 2026-11-14: confirmed addresses receive the morning edition, and
+each edition sent to a confirmed address is recorded. A dated operations
+record also documents one production timer run on 2026-08-16 that skipped an
+edition.
 
 ## Cadence and availability
 
 Subscriber-facing confirmation copy describes a weekday email. The checked-in
-systemd timer is configured for a daily 06:00 America/Los_Angeles run. A dated
-operations record confirms one past run only, not the current schedule.
+systemd timer is configured for a daily 06:00 America/Los_Angeles run.
 
 Thin mornings are skipped rather than padded with filler. This means an empty
 or small slate is an intentional quality state, not a promise to send a
 made-up edition.
 
-<Warning>
-  The source records a past timer run that skipped an edition, but does not
-  establish the current timer/provider state or that any digest was delivered.
-  Signing up is not a guarantee that a digest is being sent.
-</Warning>
-
 ## What goes in the digest
 
-When digest delivery is active, its items are drawn from published Infolitico
-stories:
+Digest items are drawn from published Infolitico stories:
 
 - a concise selection of source-backed stories;
 - the published Infolitico headline and a link to the Infolitico story;
@@ -35,8 +28,7 @@ stories:
 - the published facts and Scripture reused as-is rather than rewritten by an
   email model.
 
-The sender skips a thin slate rather than padding it. Current production
-behavior cannot be established from the source snapshot and dated run record.
+The sender skips a thin slate rather than padding it.
 
 ## Subscribe and manage consent
 
@@ -52,9 +44,16 @@ Every message includes a one-click unsubscribe link. Unsubscribing suppresses
 the address so it is not mailed again. Older signup records are not treated as
 confirmed consent and must opt in again.
 
+<Note>
+  A signup that is never confirmed stays as a pending record and never
+  receives the digest. Automatic deletion of unconfirmed signups is not
+  running yet, so those records are kept until it is, or until you ask us to
+  delete yours at [hello@infolitico.com](mailto:hello@infolitico.com).
+</Note>
+
 Read the [Privacy Policy](https://infolitico.com/privacy) for the consent
-record, retention, aggregate engagement measurement, and delivery-processor
-details.
+record, retention, the per-edition send records kept for confirmed addresses,
+aggregate engagement measurement, and delivery-processor details.
 
 ## Browse the published archive
 
