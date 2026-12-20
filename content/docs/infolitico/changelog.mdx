@@ -3,6 +3,46 @@ title: Changelog
 description: Documentation updates for Infolitico.
 ---
 
+## December 13–19, 2026
+
+30 user-facing changes shipped.
+
+### New features
+
+- image guard names a fixed rejection category ([#531](https://github.com/smynkr/infolitico/pull/531))
+- send summary-only minors matches to the angle-picker model (0067) ([#530](https://github.com/smynkr/infolitico/pull/530))
+- Psalms series step 3 — series line, isPartOf, /series/psalms, sitemap ([#527](https://github.com/smynkr/infolitico/pull/527))
+- Psalms series step 2 — migration 0066 and observe mode ([#525](https://github.com/smynkr/infolitico/pull/525))
+- anchor verses for the Psalms series (step 1) ([#524](https://github.com/smynkr/infolitico/pull/524))
+- observe-only claim check for The Reflection (INFO-424) ([#518](https://github.com/smynkr/infolitico/pull/518))
+- A/B a positive-phrased generated-image prompt (v3) per story ([#512](https://github.com/smynkr/infolitico/pull/512))
+- ledgered share-image correction so corrected headlines get a matching card (INFO-432) ([#510](https://github.com/smynkr/infolitico/pull/510))
+- enforce the source-grounding gate by default (INFO-424) ([#501](https://github.com/smynkr/infolitico/pull/501))
+- ledgered headline and dek corrections (0064, INFO-432) ([#500](https://github.com/smynkr/infolitico/pull/500))
+- name the accountable publisher on the About page ([#499](https://github.com/smynkr/infolitico/pull/499))
+- attribute morning-digest story clicks (INFO-427) ([#496](https://github.com/smynkr/infolitico/pull/496))
+- record the referring site for story page loads (INFO-426) ([#494](https://github.com/smynkr/infolitico/pull/494))
+- source-grounding gate — fetch the article and check claims against it (INFO-424) ([#498](https://github.com/smynkr/infolitico/pull/498))
+- block automated newsletter signups from triggering confirmation email (INFO-425) ([#495](https://github.com/smynkr/infolitico/pull/495))
+
+### Fixes
+
+- review follow-ups from #530 and #531 ([#532](https://github.com/smynkr/infolitico/pull/532))
+- rescue flagged v2 image renders with the v3 prompt; unpopulated final attempt ([#529](https://github.com/smynkr/infolitico/pull/529))
+- anchor the series race matcher; count series caps as cap bookkeeping ([#528](https://github.com/smynkr/infolitico/pull/528))
+- /privacy states the 30-day deletion of unconfirmed signups ([#521](https://github.com/smynkr/infolitico/pull/521))
+- close the #505/#507/#511 review punch list ([#519](https://github.com/smynkr/infolitico/pull/519))
+- read punctuated Title Case headlines as Title Case in the name check ([#520](https://github.com/smynkr/infolitico/pull/520))
+- close the #503/#508/#510 review punch list ([#516](https://github.com/smynkr/infolitico/pull/516))
+- accept quotations the fetched article itself quotes (Hard Rule 8, INFO-424) ([#514](https://github.com/smynkr/infolitico/pull/514))
+- stop enforce mode rejecting outlines that quote the article (INFO-424) ([#511](https://github.com/smynkr/infolitico/pull/511))
+- restore the applied 0060 newsletter purge migration and correct the privacy page ([#507](https://github.com/smynkr/infolitico/pull/507))
+- require a subheadline on a publish verdict, repaired through the existing polish repair pass ([#509](https://github.com/smynkr/infolitico/pull/509))
+- let a clean generated image publish as the last viable asset instead of discarding the story ([#505](https://github.com/smynkr/infolitico/pull/505))
+- answer the source-URL resolver's pinned lookup in both Node call shapes (INFO-409) ([#502](https://github.com/smynkr/infolitico/pull/502))
+- switch off the homepage ticker's dead market quote providers ([#508](https://github.com/smynkr/infolitico/pull/508))
+- single h1 on corrected stories, 404 for encoded-slash paths, and a log line for dropped signups ([#503](https://github.com/smynkr/infolitico/pull/503))
+
 ## December 6–12, 2026
 
 No user-facing changes shipped this window. (0 merged PRs were filtered as non-user-facing.)
