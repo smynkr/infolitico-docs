@@ -81,8 +81,12 @@ gate clears, and the story publishes.
   [editorial standards](/infolitico/editorial-standards)).
 - Verified data (verses, commentary quotes, protected-person policy) is
   attached in code between stages, never trusted to a model's own output.
-- Every story must clear the guards before publication; a story that fails a
-  gate is rejected, not repaired by prompt.
+- Every story must clear the guards before publication. The claim gate allows
+  one in-run repair — a claim the source contradicts or does not support is
+  corrected to match the source's own wording or removed — after which the
+  rewritten story is re-checked from the start, including one pass over the
+  Reflection and Prayer when a contradiction was repaired. A story that still
+  fails any gate is rejected.
 
 <Cards>
   <Card title="Editorial standards" icon="shield-check" href="/infolitico/editorial-standards">
