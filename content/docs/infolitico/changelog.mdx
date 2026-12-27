@@ -3,6 +3,54 @@ title: Changelog
 description: Documentation updates for Infolitico.
 ---
 
+## December 20–26, 2026
+
+35 user-facing changes shipped.
+
+### New features
+
+- four stories per batch, and one repair for a claim that contradicts its source (INFO-414) ([#568](https://github.com/smynkr/infolitico/pull/568))
+- publish up to three stories per scheduled batch ([#556](https://github.com/smynkr/infolitico/pull/556))
+
+### Updates
+
+- Stop scheduled batches spending generations on stories that cannot publish ([#553](https://github.com/smynkr/infolitico/pull/553))
+- Rank evidence before scheduled generation and target rejected passages ([#552](https://github.com/smynkr/infolitico/pull/552))
+- Pilot five direct community, health and science feeds ([#551](https://github.com/smynkr/infolitico/pull/551))
+- Preserve permitted alternatives in factual claims and repairs ([#550](https://github.com/smynkr/infolitico/pull/550))
+- Keep explicit no-picture decisions from stopping scheduled batches ([#549](https://github.com/smynkr/infolitico/pull/549))
+- Read the saved worker brief during run-scoped image recovery ([#548](https://github.com/smynkr/infolitico/pull/548))
+- Recover grounded stories and image misses within bounded scheduled spend ([#547](https://github.com/smynkr/infolitico/pull/547))
+- Prevent street addresses from becoming story subjects or portraits ([#546](https://github.com/smynkr/infolitico/pull/546))
+- Distinguish sourced work titles and abbreviated years from quotations ([#545](https://github.com/smynkr/infolitico/pull/545))
+- Qualify distinct events, recover publisher evidence and improve draft and image conversion ([#544](https://github.com/smynkr/infolitico/pull/544))
+- Fix large-text navigation, search and stale story states on iOS and Android ([#543](https://github.com/smynkr/infolitico/pull/543))
+- Expire story listings on takedown, bound RSS probes and reconcile stale preview guidance ([#541](https://github.com/smynkr/infolitico/pull/541))
+- Target two daily reflections per scheduled batch within fixed evidence and generation budgets ([#542](https://github.com/smynkr/infolitico/pull/542))
+- Reconcile Supabase Preview migration history without replaying production SQL ([#540](https://github.com/smynkr/infolitico/pull/540))
+- Ground stories in matching full articles, not cut-off teasers or player notices ([#539](https://github.com/smynkr/infolitico/pull/539))
+- Polish the native reader and return to a verified story in place ([#538](https://github.com/smynkr/infolitico/pull/538))
+- INFO-530: screen the final story for protected people before spending on images ([#537](https://github.com/smynkr/infolitico/pull/537))
+- Native iOS and Android reader with public, eligibility-checked editions ([#536](https://github.com/smynkr/infolitico/pull/536))
+- Stop wasting image work on rejected stories and report actual render failures ([#534](https://github.com/smynkr/infolitico/pull/534))
+- Restore themes sitemap, counts, scores and accurate homepage smoke metrics ([#535](https://github.com/smynkr/infolitico/pull/535))
+
+### Fixes
+
+- rescue finished stories that have no backup picture, and catch repeats by finished headline (INFO-414) ([#567](https://github.com/smynkr/infolitico/pull/567))
+- correct Reflection numbers the source does not state, and stop a name check splitting "4Matic" (INFO-414) ([#566](https://github.com/smynkr/infolitico/pull/566))
+- stop Reflections from stating numbers the model worked out (INFO-414) ([#565](https://github.com/smynkr/infolitico/pull/565))
+- find a picture in the article when the summary has none (INFO-414) ([#564](https://github.com/smynkr/infolitico/pull/564))
+- stop publishing one person's news twice when the headlines differ (INFO-414) ([#563](https://github.com/smynkr/infolitico/pull/563))
+- stop two avoidable picture losses, and use Psalm 78:7 and 131:3 (INFO-414) ([#562](https://github.com/smynkr/infolitico/pull/562))
+- say what the outline and image retries must change (INFO-414) ([#561](https://github.com/smynkr/infolitico/pull/561))
+- stop losing finished stories to a prayer opening or "St. Peter's" (INFO-414) ([#560](https://github.com/smynkr/infolitico/pull/560))
+- tell the polish repair which sentence is wrong (INFO-414) ([#559](https://github.com/smynkr/infolitico/pull/559))
+- stop publishing the same story twice when only the summaries differ (INFO-414) ([#558](https://github.com/smynkr/infolitico/pull/558))
+- stop two false rejections found in the first live batch (INFO-414) ([#557](https://github.com/smynkr/infolitico/pull/557))
+- stop losing finished stories to misread text and avoidable length ([#555](https://github.com/smynkr/infolitico/pull/555))
+- retry a flagged illustration with a people-free scene, not a cropped phrase ([#554](https://github.com/smynkr/infolitico/pull/554))
+
 ## December 13–19, 2026
 
 30 user-facing changes shipped.
